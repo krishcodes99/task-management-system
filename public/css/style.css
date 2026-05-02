@@ -1,0 +1,177 @@
+body {
+    background-color: #0f172a;  /* deep dark blue (better than black) */
+    color: #e2e8f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3 {
+    color: #f8fafc;
+}
+
+p {
+    color: #cbd5e1;
+}
+
+.task {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    background-color: #0984e3;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #74b9ff;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.container {
+    max-width: 900px;
+}
+
+.card {
+    background: #1e293b;
+    border: none;
+    border-radius: 12px;
+    color: #e2e8f0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+}
+
+a {
+    color: #4da3ff;
+}
+
+a:hover {
+    color: #82c7ff;
+}
+
+.form-control {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+.form-control::placeholder {
+    color: #aaa;
+}
+
+.form-control:focus {
+    background-color: #2a2a2a;
+    color: #fff;
+    border-color: #0d6efd;
+    box-shadow: none;
+}
+
+.badge.bg-success {
+    background-color: #22c55e !important;
+}
+
+.badge.bg-warning {
+    background-color: #facc15 !important;
+    color: #000;
+}
+
+.completed-task {
+    text-decoration: line-through;
+    color: #94a3b8; /* soft gray (visible on dark bg) */
+    opacity: 0.8;
+}
+
+.custom-navbar {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.navbar-brand {
+    color: #f8fafc;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand:hover {
+    color: #38bdf8;
+}
+
+.custom-navbar {
+    border: 1px solid #334155;
+}
+
+/*Modal */
+
+/* Modal background */
+.modal-content {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+/* Modal header */
+.modal-header {
+    border-bottom: 1px solid #334155;
+}
+
+/* Modal footer */
+.modal-footer {
+    border-top: 1px solid #334155;
+}
+
+/* Modal title */
+.modal-title {
+    color: #f8fafc;
+}
+
+.modal .form-control {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+}
+
+.modal .form-control::placeholder {
+    color: #94a3b8;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* Fade-in animation */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
